@@ -20,4 +20,4 @@
 
 
 ### References
-[Software Quality Assurance] (https://en.wikipedia.org/wiki/Software_quality_assurance).
+Visit [Software Quality Assurance](https://en.wikipedia.org/wiki/Software_quality_assurance).
