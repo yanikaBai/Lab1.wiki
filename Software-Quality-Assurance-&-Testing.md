@@ -2,6 +2,11 @@
 
 "Quality is the totality of features and characteristics of a product or service that bear on its ability to satisfy stated or implied needs"
 
+
+**Software Quality Assurance (SQA)**
+SQA encompasses the entire software development process, which includes processes such as requirements definition, software design, coding, source code control, code reviews, software configuration management, testing, release management, and product integration. SQA is organized into goals, commitments, abilities, activities, measurements, and verifications.
+
+
 ## **Learning Outcome**
 1.    Articulate the concept of quality in software
 2.    Manage the software defect process
