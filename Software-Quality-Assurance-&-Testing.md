@@ -1,8 +1,8 @@
-****#Software Quality Assurance & Testing****
+# ****Software Quality Assurance & Testing****
 
 "Quality is the totality of features and characteristics of a product or service that bear on its ability to satisfy stated or implied needs"
 
-**##Learning Outcome**
+## **Learning Outcome**
 1.    Articulate the concept of quality in software
 2.    Manage the software defect process
 3.    Devise and implement unit tests
